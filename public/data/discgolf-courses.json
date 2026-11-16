@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-09T14:08:29.826Z",
+  "updatedAt": "2026-11-16T13:52:19.128Z",
   "sources": [
     "https://discgolfmetrix.com/api.php?content=courses_list&country_code=EE",
     "https://www.openstreetmap.org/copyright"
@@ -14191,6 +14191,30 @@
       "osmUrl": null
     },
     {
+      "id": "metrix:49231",
+      "name": "Raasiku discgolfi park",
+      "latitude": 59.376286927547,
+      "longitude": 25.18713351966602,
+      "county": "Harjumaa",
+      "locality": null,
+      "status": "active",
+      "endDate": null,
+      "layouts": [
+        {
+          "id": "49232",
+          "name": "2 x 9 korvi",
+          "endedAt": null
+        },
+        {
+          "id": "49213",
+          "name": "9 korvi",
+          "endedAt": null
+        }
+      ],
+      "metrixUrl": "https://discgolfmetrix.com/course/49213",
+      "osmUrl": null
+    },
+    {
       "id": "metrix:42161",
       "name": "rae",
       "latitude": 58.146249435491,
@@ -14650,7 +14674,7 @@
         {
           "id": "42403",
           "name": "Respo 2025",
-          "endedAt": null
+          "endedAt": "2026-11-13"
         },
         {
           "id": "22754",
@@ -14705,7 +14729,7 @@
         {
           "id": "36602",
           "name": "Respo Talverada 2024/25 OB-dega",
-          "endedAt": "2026-03-22"
+          "endedAt": null
         }
       ],
       "metrixUrl": "https://discgolfmetrix.com/course/30047",
@@ -19981,7 +20005,7 @@
         },
         {
           "id": "12950",
-          "name": "2 x 9 LED",
+          "name": "Valtu LED",
           "endedAt": null
         },
         {
@@ -20101,6 +20125,11 @@
         {
           "id": "41185",
           "name": "13 korvi",
+          "endedAt": null
+        },
+        {
+          "id": "49264",
+          "name": "2 x 13 korvi",
           "endedAt": null
         },
         {
@@ -20588,9 +20617,19 @@
           "endedAt": "2019-10-23"
         },
         {
+          "id": "49249",
+          "name": "1x9",
+          "endedAt": null
+        },
+        {
           "id": "5767",
           "name": "20017",
           "endedAt": "2016-12-24"
+        },
+        {
+          "id": "49248",
+          "name": "2x9",
+          "endedAt": null
         },
         {
           "id": "20873",

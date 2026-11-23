@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16T13:52:19.128Z",
+  "updatedAt": "2026-11-23T16:17:09.224Z",
   "sources": [
     "https://discgolfmetrix.com/api.php?content=courses_list&country_code=EE",
     "https://www.openstreetmap.org/copyright"
@@ -1296,13 +1296,13 @@
       "longitude": 24.644405450919578,
       "county": null,
       "locality": null,
-      "status": "closed",
-      "endDate": "2026-05-09",
+      "status": "active",
+      "endDate": null,
       "layouts": [
         {
           "id": "40503",
           "name": "Discgolf.ee trennid - 63 korvi",
-          "endedAt": "2026-05-09"
+          "endedAt": "2026-12-09"
         }
       ],
       "metrixUrl": "https://discgolfmetrix.com/course/40503",
@@ -4033,6 +4033,25 @@
         }
       ],
       "metrixUrl": "https://discgolfmetrix.com/course/31223",
+      "osmUrl": null
+    },
+    {
+      "id": "metrix:49286",
+      "name": "Järva-Jaani siserada",
+      "latitude": 59.04631301682019,
+      "longitude": 25.88771399946316,
+      "county": "Järvamaa",
+      "locality": "Järva-Jaani",
+      "status": "active",
+      "endDate": null,
+      "layouts": [
+        {
+          "id": "49234",
+          "name": "JJDG Putilabor",
+          "endedAt": null
+        }
+      ],
+      "metrixUrl": "https://discgolfmetrix.com/course/49234",
       "osmUrl": null
     },
     {
@@ -14094,7 +14113,7 @@
     },
     {
       "id": "metrix:1366",
-      "name": "Pühalepa",
+      "name": "Pühalepa &rarr; A 21 2020",
       "latitude": 58.98802588928357,
       "longitude": 22.8054013915405,
       "county": "Hiiu Maakond",
@@ -14121,6 +14140,11 @@
           "id": "18583",
           "name": "B 21 2020",
           "endedAt": "2021-03-30"
+        },
+        {
+          "id": "49330",
+          "name": "Led/glow (11-korvine ajutine rada)",
+          "endedAt": null
         },
         {
           "id": "37563",
@@ -14250,6 +14274,25 @@
         }
       ],
       "metrixUrl": "https://discgolfmetrix.com/course/42056",
+      "osmUrl": null
+    },
+    {
+      "id": "metrix:49336",
+      "name": "Raeküla PRO 9 korvi &rarr; 1 AM",
+      "latitude": 58.36000905724492,
+      "longitude": 24.58438339672648,
+      "county": "Pärnu",
+      "locality": null,
+      "status": "active",
+      "endDate": null,
+      "layouts": [
+        {
+          "id": "49336",
+          "name": "1 AM",
+          "endedAt": null
+        }
+      ],
+      "metrixUrl": "https://discgolfmetrix.com/course/49336",
       "osmUrl": null
     },
     {
@@ -17908,6 +17951,11 @@
           "endedAt": "2026-03-12"
         },
         {
+          "id": "48955",
+          "name": "Sportland ROOSI DG 2027 - 19 korvi",
+          "endedAt": null
+        },
+        {
           "id": "25991",
           "name": "Tartu LED-i mäng 2x10 Roosi DG park",
           "endedAt": null
@@ -21046,6 +21094,11 @@
           "id": "41046",
           "name": "Talvekarikas 2024",
           "endedAt": "2024-11-17"
+        },
+        {
+          "id": "49297",
+          "name": "Talvekarikas 2027 Vooremäe",
+          "endedAt": "2026-11-21"
         },
         {
           "id": "27238",

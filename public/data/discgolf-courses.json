@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:14:36.309Z",
+  "updatedAt": "2026-12-07T17:22:58.305Z",
   "sources": [
     "https://discgolfmetrix.com/api.php?content=courses_list&country_code=EE",
     "https://www.openstreetmap.org/copyright"
@@ -4097,6 +4097,25 @@
         }
       ],
       "metrixUrl": "https://discgolfmetrix.com/course/41473",
+      "osmUrl": null
+    },
+    {
+      "id": "metrix:49361",
+      "name": "Järva-Jaani talverada Kasekoppel",
+      "latitude": 59.044795900590145,
+      "longitude": 25.8779639806136,
+      "county": "Järva-Jaani",
+      "locality": null,
+      "status": "active",
+      "endDate": null,
+      "layouts": [
+        {
+          "id": "49361",
+          "name": "Järva-Jaani talverada Kasekoppel",
+          "endedAt": "2027-05-01"
+        }
+      ],
+      "metrixUrl": "https://discgolfmetrix.com/course/49361",
       "osmUrl": null
     },
     {
@@ -14178,7 +14197,7 @@
     },
     {
       "id": "metrix:1366",
-      "name": "Pühalepa &rarr; A 21 2020",
+      "name": "Pühalepa",
       "latitude": 58.98802588928357,
       "longitude": 22.8054013915405,
       "county": "Hiiu Maakond",
@@ -14342,8 +14361,8 @@
       "osmUrl": null
     },
     {
-      "id": "metrix:49336",
-      "name": "Raeküla PRO 9 korvi &rarr; 1 AM",
+      "id": "metrix:49334",
+      "name": "Raeküla PRO 9 korvi &rarr; 1 pro",
       "latitude": 58.36000905724492,
       "longitude": 24.58438339672648,
       "county": "Pärnu",
@@ -14355,9 +14374,14 @@
           "id": "49336",
           "name": "1 AM",
           "endedAt": null
+        },
+        {
+          "id": "49335",
+          "name": "1 pro",
+          "endedAt": null
         }
       ],
-      "metrixUrl": "https://discgolfmetrix.com/course/49336",
+      "metrixUrl": "https://discgolfmetrix.com/course/49335",
       "osmUrl": null
     },
     {
@@ -17393,6 +17417,25 @@
         }
       ],
       "metrixUrl": "https://discgolfmetrix.com/course/45204",
+      "osmUrl": null
+    },
+    {
+      "id": "metrix:49385",
+      "name": "Talvekarikas ANTSLA 2026/27",
+      "latitude": 57.83154954156561,
+      "longitude": 26.521965385052454,
+      "county": null,
+      "locality": null,
+      "status": "closed",
+      "endDate": "2026-12-05",
+      "layouts": [
+        {
+          "id": "49385",
+          "name": "Talvekarikas ANTSLA 2026/27",
+          "endedAt": "2026-12-05"
+        }
+      ],
+      "metrixUrl": "https://discgolfmetrix.com/course/49385",
       "osmUrl": null
     },
     {

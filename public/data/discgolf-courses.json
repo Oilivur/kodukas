@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:22:58.305Z",
+  "updatedAt": "2026-12-14T23:04:43.717Z",
   "sources": [
     "https://discgolfmetrix.com/api.php?content=courses_list&country_code=EE",
     "https://www.openstreetmap.org/copyright"
@@ -1309,8 +1309,8 @@
       "longitude": 24.644405450919578,
       "county": null,
       "locality": null,
-      "status": "active",
-      "endDate": null,
+      "status": "closed",
+      "endDate": "2026-12-09",
       "layouts": [
         {
           "id": "40503",
